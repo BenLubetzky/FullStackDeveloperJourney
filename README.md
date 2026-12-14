@@ -12,3 +12,8 @@ https://www.theodinproject.com/lessons/foundations-motivation-and-mindset
 https://simpleprogrammer.com/taking-breaks-will-boost-productivity/
 https://dev.to/theodinproject/becoming-a-top-success-story-mindset-3dp2
 https://poorvucenter.yale.edu/teaching/teaching-resource-library/learning-styles-as-a-myth
+
+13/12/2026
+https://www.theodinproject.com/lessons/foundations-asking-for-help
+https://dontasktoask.com/
+https://xyproblem.info/
