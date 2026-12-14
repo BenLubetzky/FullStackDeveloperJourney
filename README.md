@@ -17,3 +17,17 @@ https://poorvucenter.yale.edu/teaching/teaching-resource-library/learning-styles
 https://www.theodinproject.com/lessons/foundations-asking-for-help
 https://dontasktoask.com/
 https://xyproblem.info/
+https://www.theodinproject.com/lessons/foundations-join-the-odin-community
+how to use discord - https://www.youtube.com/watch?v=TJ13BA3-NR4
+
+14/12/2026
+https://www.theodinproject.com/lessons/foundations-how-does-the-web-work
+https://www.youtube.com/watch?v=eHp1l73ztB8
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+https://www.youtube.com/watch?v=7_LPdttKXPc
+https://www.youtube.com/watch?v=x3c1ih2NJEg
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Browsing_the_web
+https://www.youtube.com/watch?v=BrXPcaRlBqo
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name#how_does_a_dns_request_work
+https://www.youtube.com/watch?v=72snZctFFtA&t=45s
