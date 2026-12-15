@@ -31,3 +31,8 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/E
 https://www.youtube.com/watch?v=BrXPcaRlBqo
 https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name#how_does_a_dns_request_work
 https://www.youtube.com/watch?v=72snZctFFtA&t=45s
+
+15/12/2026
+https://www.theodinproject.com/lessons/foundations-installations
+https://github.com/TheOdinProject/curriculum/blob/main/foundations/installations/installation_guides/linux/virtual_machine.md
+https://github.com/TheOdinProject/curriculum/blob/main/foundations/installations/installation_guides/chrome/linux.md
