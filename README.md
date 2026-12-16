@@ -36,3 +36,7 @@ https://www.youtube.com/watch?v=72snZctFFtA&t=45s
 https://www.theodinproject.com/lessons/foundations-installations
 https://github.com/TheOdinProject/curriculum/blob/main/foundations/installations/installation_guides/linux/virtual_machine.md
 https://github.com/TheOdinProject/curriculum/blob/main/foundations/installations/installation_guides/chrome/linux.md
+
+16/12/2026
+https://www.theodinproject.com/lessons/foundations-text-editors
+https://www.youtube.com/watch?v=ORrELERGIHs&t=103s
