@@ -40,3 +40,7 @@ https://github.com/TheOdinProject/curriculum/blob/main/foundations/installations
 16/12/2026
 https://www.theodinproject.com/lessons/foundations-text-editors
 https://www.youtube.com/watch?v=ORrELERGIHs&t=103s
+https://www.theodinproject.com/lessons/foundations-command-line-basics
+https://swcarpentry.github.io/shell-novice/01-intro.html
+https://swcarpentry.github.io/shell-novice/02-filedir.html
+https://swcarpentry.github.io/shell-novice/03-create.html
