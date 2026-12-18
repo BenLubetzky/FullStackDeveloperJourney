@@ -49,3 +49,8 @@ https://swcarpentry.github.io/shell-novice/03-create.html
 https://www.theodinproject.com/lessons/foundations-setting-up-git
 https://github.com/TheOdinProject/curriculum/blob/main/foundations/installations/installation_guides/git/linux.md
 https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection?platform=linux
+https://www.theodinproject.com/lessons/foundations-introduction-to-git
+https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git
+https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+https://www.youtube.com/watch?v=2ReR1YJrNOM
