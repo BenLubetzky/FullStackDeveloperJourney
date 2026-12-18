@@ -44,3 +44,8 @@ https://www.theodinproject.com/lessons/foundations-command-line-basics
 https://swcarpentry.github.io/shell-novice/01-intro.html
 https://swcarpentry.github.io/shell-novice/02-filedir.html
 https://swcarpentry.github.io/shell-novice/03-create.html
+
+18/12/2026
+https://www.theodinproject.com/lessons/foundations-setting-up-git
+https://github.com/TheOdinProject/curriculum/blob/main/foundations/installations/installation_guides/git/linux.md
+https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection?platform=linux
