@@ -57,3 +57,7 @@ https://www.youtube.com/watch?v=2ReR1YJrNOM
 
 19/12/2026
 https://www.theodinproject.com/lessons/foundations-git-basics
+https://www.theodinproject.com/lessons/foundations-introduction-to-html-and-css
+https://www.youtube.com/watch?v=gT0Lh1eYk78
+https://www.theodinproject.com/lessons/foundations-elements-and-tags
+https://www.youtube.com/watch?v=X4sClFRMJ00
