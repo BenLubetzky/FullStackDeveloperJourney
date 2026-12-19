@@ -61,3 +61,5 @@ https://www.theodinproject.com/lessons/foundations-introduction-to-html-and-css
 https://www.youtube.com/watch?v=gT0Lh1eYk78
 https://www.theodinproject.com/lessons/foundations-elements-and-tags
 https://www.youtube.com/watch?v=X4sClFRMJ00
+https://www.theodinproject.com/lessons/foundations-html-boilerplate
+https://www.youtube.com/watch?v=V8UAEoOvqFg&t=93s
