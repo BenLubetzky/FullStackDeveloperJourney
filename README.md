@@ -70,3 +70,8 @@ https://www.theodinproject.com/lessons/foundations-working-with-text
 https://www.youtube.com/watch?v=yqcd-XkxZNM&t=35s
 https://www.youtube.com/watch?v=gW6cBZLUk6M&t=5s
 https://www.theodinproject.com/lessons/foundations-lists
+https://www.theodinproject.com/lessons/foundations-links-and-images
+https://www.youtube.com/watch?v=tsEQgGjSmkM
+https://www.youtube.com/watch?v=0xoztJCHpbQ
+https://www.youtube.com/watch?v=ta3Oxx7Yqbo
+https://internetingishard.netlify.app/html-and-css/links-and-images/
