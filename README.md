@@ -64,3 +64,8 @@ https://www.youtube.com/watch?v=X4sClFRMJ00
 https://www.theodinproject.com/lessons/foundations-html-boilerplate
 https://www.youtube.com/watch?v=V8UAEoOvqFg&t=93s
 https://www.geeksforgeeks.org/linux-unix/using-curl-to-make-rest-api-requests/
+
+20/12/2026
+https://www.theodinproject.com/lessons/foundations-working-with-text
+https://www.youtube.com/watch?v=yqcd-XkxZNM&t=35s
+https://www.youtube.com/watch?v=gW6cBZLUk6M&t=5s
