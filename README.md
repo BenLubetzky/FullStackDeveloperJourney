@@ -69,3 +69,4 @@ https://www.geeksforgeeks.org/linux-unix/using-curl-to-make-rest-api-requests/
 https://www.theodinproject.com/lessons/foundations-working-with-text
 https://www.youtube.com/watch?v=yqcd-XkxZNM&t=35s
 https://www.youtube.com/watch?v=gW6cBZLUk6M&t=5s
+https://www.theodinproject.com/lessons/foundations-lists
