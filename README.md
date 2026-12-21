@@ -75,3 +75,8 @@ https://www.youtube.com/watch?v=tsEQgGjSmkM
 https://www.youtube.com/watch?v=0xoztJCHpbQ
 https://www.youtube.com/watch?v=ta3Oxx7Yqbo
 https://internetingishard.netlify.app/html-and-css/links-and-images/
+
+21/20/2026
+https://www.theodinproject.com/lessons/foundations-commit-messages
+https://cbea.ms/git-commit
+https://www.theodinproject.com/lessons/foundations-recipes
