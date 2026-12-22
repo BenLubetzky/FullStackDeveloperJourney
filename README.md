@@ -84,3 +84,5 @@ https://www.theodinproject.com/lessons/foundations-recipes
 22/20/2026
 https://www.theodinproject.com/lessons/foundations-intro-to-css
 https://github.com/TheOdinProject/css-exercises
+https://www.theodinproject.com/lessons/foundations-the-cascade
+https://2019.wattenberger.com/blog/css-cascade
