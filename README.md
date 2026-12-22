@@ -86,3 +86,8 @@ https://www.theodinproject.com/lessons/foundations-intro-to-css
 https://github.com/TheOdinProject/css-exercises
 https://www.theodinproject.com/lessons/foundations-the-cascade
 https://2019.wattenberger.com/blog/css-cascade
+https://www.theodinproject.com/lessons/foundations-inspecting-html-and-css
+https://developer.chrome.com/docs/devtools/overview/
+https://developer.chrome.com/docs/devtools/open/
+https://developer.chrome.com/docs/devtools/dom/
+https://developer.chrome.com/docs/devtools/css
