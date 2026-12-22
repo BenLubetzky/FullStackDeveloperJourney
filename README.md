@@ -14,6 +14,11 @@ and videos as well as some github sources.
 
  ![A guy coding in a similar setup to mine](https://camo.githubusercontent.com/acc28d1def7010ef2f537b36c6176d82c21e75c9cfa02bad436931272162575c/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966)
 
+## Books I've read/still reading
+
+- Google, O fenómeno que está a mudar o mundo
+- Hard Drive: Bill Gates and the Making of the Microsoft Empire
+
 ## Articles/Videos that I've used along the way
 
 ### 11/12/2026
