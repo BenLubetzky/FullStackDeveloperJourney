@@ -1,0 +1,43 @@
+/* styles.css */
+
+.make-me-red {
+    color: red;
+}
+
+.make-me-big {
+    font-size: 3rem;
+}
+
+#testing {
+    color: #6b6b1e;
+}
+
+.orange,
+.blue {
+    font-size: 4rem;
+    background-color: rgb(63, 47, 211);
+}
+
+.orange {
+    color: hsl(39, 100%, 50%, 0.1);
+}
+
+.blue {
+    color: blue;
+}
+
+.orange.blue {
+    color: green;
+}
+
+.footer .subsection {
+    color: orange;
+    font-family: "Inter";
+    font-weight: 700;
+    text-align: center;
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+}

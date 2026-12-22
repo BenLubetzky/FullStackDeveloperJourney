@@ -80,3 +80,7 @@ https://internetingishard.netlify.app/html-and-css/links-and-images/
 https://www.theodinproject.com/lessons/foundations-commit-messages
 https://cbea.ms/git-commit
 https://www.theodinproject.com/lessons/foundations-recipes
+
+22/20/2026
+https://www.theodinproject.com/lessons/foundations-intro-to-css
+https://github.com/TheOdinProject/css-exercises
