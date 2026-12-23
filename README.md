@@ -119,3 +119,8 @@ and videos as well as some github sources.
 3. https://www.youtube.com/watch?v=HdZHcFWcAd8
 4. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model
 5. https://css-tricks.com/almanac/properties/m/margin/
+6. https://www.theodinproject.com/lessons/foundations-block-and-inline
+7. https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Normal_Flow
+8. https://www.w3schools.com/html/html_blocks.asp
+9. https://www.digitalocean.com/community/tutorials/css-display-inline-vs-inline-block
+10.https://www.w3schools.com/css/css_font.asp
