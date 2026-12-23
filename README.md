@@ -97,12 +97,12 @@ and videos as well as some github sources.
 8. https://www.youtube.com/watch?v=ta3Oxx7Yqbo
 9. https://internetingishard.netlify.app/html-and-css/links-and-images/
 
-### 21/20/2026
+### 21/12/2026
 1. https://www.theodinproject.com/lessons/foundations-commit-messages
 2. https://cbea.ms/git-commit
 3. https://www.theodinproject.com/lessons/foundations-recipes
 
-### 22/20/2026
+### 22/12/2026
 1. https://www.theodinproject.com/lessons/foundations-intro-to-css
 2. https://github.com/TheOdinProject/css-exercises
 3. https://www.theodinproject.com/lessons/foundations-the-cascade
@@ -112,3 +112,10 @@ and videos as well as some github sources.
 7. https://developer.chrome.com/docs/devtools/open/
 8. https://developer.chrome.com/docs/devtools/dom/
 8. https://developer.chrome.com/docs/devtools/css
+
+## 23/12/2026
+1. https://www.theodinproject.com/lessons/foundations-the-box-model
+2. https://www.youtube.com/watch?v=rIO5326FgPE
+3. https://www.youtube.com/watch?v=HdZHcFWcAd8
+4. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model
+5. https://css-tricks.com/almanac/properties/m/margin/
