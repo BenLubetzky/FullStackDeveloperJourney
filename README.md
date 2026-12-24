@@ -123,4 +123,13 @@ and videos as well as some github sources.
 7. https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Normal_Flow
 8. https://www.w3schools.com/html/html_blocks.asp
 9. https://www.digitalocean.com/community/tutorials/css-display-inline-vs-inline-block
-10.https://www.w3schools.com/css/css_font.asp
+10. https://www.w3schools.com/css/css_font.asp
+
+## 24/12/2026 
+1. https://www.theodinproject.com/lessons/foundations-introduction-to-flexbox
+2. https://www.theodinproject.com/lessons/foundations-growing-and-shrinking
+3. https://www.w3.org/TR/css-flexbox-1/#flex-common
+4. https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex
+5. https://www.youtube.com/watch?v=phWxA89Dy94&t=11s
+6. https://www.theodinproject.com/lessons/foundations-axes
+7. https://flexboxfroggy.com/
