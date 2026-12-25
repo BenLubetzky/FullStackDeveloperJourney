@@ -133,3 +133,6 @@ and videos as well as some github sources.
 5. https://www.youtube.com/watch?v=phWxA89Dy94&t=11s
 6. https://www.theodinproject.com/lessons/foundations-axes
 7. https://flexboxfroggy.com/
+
+## 25/12/2026
+1. https://www.theodinproject.com/lessons/foundations-landing-page
