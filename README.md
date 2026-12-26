@@ -136,3 +136,10 @@ and videos as well as some github sources.
 
 ## 25/12/2026
 1. https://www.theodinproject.com/lessons/foundations-landing-page
+
+## 26/12/2026
+1. https://www.theodinproject.com/lessons/foundations-variables-and-operators
+2. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript
+3. https://javascript.info/variables
+4. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Math
+5. https://javascript.info/operators
