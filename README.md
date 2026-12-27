@@ -143,3 +143,12 @@ and videos as well as some github sources.
 3. https://javascript.info/variables
 4. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Math
 5. https://javascript.info/operators
+
+## 27/12/2026
+1. https://www.theodinproject.com/lessons/foundations-installing-node-js
+2. https://github.com/TheOdinProject/curriculum/blob/main/foundations/javascript_basics/installation_guides/linux.md
+3. https://dev.to/thanhtr99270163/what-is-runtime-environment-rte-3hh7
+4. https://www.theodinproject.com/lessons/foundations-data-types-and-conditionals
+5. https://javascript.info/types
+6. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Strings
+7. https://www.w3schools.com/js/js_string_methods.asp
