@@ -152,3 +152,5 @@ and videos as well as some github sources.
 5. https://javascript.info/types
 6. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Strings
 7. https://www.w3schools.com/js/js_string_methods.asp
+8. https://javascript.info/comparison
+9. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Conditionals
