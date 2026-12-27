@@ -154,3 +154,5 @@ and videos as well as some github sources.
 7. https://www.w3schools.com/js/js_string_methods.asp
 8. https://javascript.info/comparison
 9. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Conditionals
+10. https://javascript.info/ifelse
+11. https://github.com/TheOdinProject/javascript-exercises#how-to-use-these-exercises
