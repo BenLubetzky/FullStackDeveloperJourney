@@ -156,3 +156,10 @@ and videos as well as some github sources.
 9. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Conditionals
 10. https://javascript.info/ifelse
 11. https://github.com/TheOdinProject/javascript-exercises#how-to-use-these-exercises
+
+## 28/12/2026
+1. https://www.theodinproject.com/lessons/foundations-javascript-developer-tools
+2. https://javascript.info/debugging-chrome
+3. https://developer.chrome.com/docs/devtools/css/reference/
+4. https://developer.chrome.com/docs/devtools/javascript/breakpoints/
+5. https://developer.chrome.com/docs/devtools/console/
