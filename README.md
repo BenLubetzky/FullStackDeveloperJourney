@@ -163,3 +163,12 @@ and videos as well as some github sources.
 3. https://developer.chrome.com/docs/devtools/css/reference/
 4. https://developer.chrome.com/docs/devtools/javascript/breakpoints/
 5. https://developer.chrome.com/docs/devtools/console/
+
+## 29/12/2026
+1. https://www.theodinproject.com/lessons/foundations-function-basics
+2. https://javascript.info/function-basics
+3. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Functions
+4. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Return_values
+5. https://javascript.info/function-expressions
+6. https://javascript.info/arrow-functions-basics
+7. https://www.javascripttutorial.net/javascript-call-stack/
