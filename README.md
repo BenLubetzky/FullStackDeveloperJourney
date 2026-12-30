@@ -172,3 +172,9 @@ and videos as well as some github sources.
 5. https://javascript.info/function-expressions
 6. https://javascript.info/arrow-functions-basics
 7. https://www.javascripttutorial.net/javascript-call-stack/
+
+## 30/12/2026
+1. https://www.theodinproject.com/lessons/foundations-problem-solving
+2. https://www.freecodecamp.org/news/how-to-think-like-a-programmer-lessons-in-problem-solving-d1d8bf1de7d2/
+3. https://www.youtube.com/watch?v=azcrPFhaY9k
+4. https://builtin.com/data-science/pseudocode
