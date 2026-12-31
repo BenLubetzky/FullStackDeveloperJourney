@@ -178,3 +178,10 @@ and videos as well as some github sources.
 2. https://www.freecodecamp.org/news/how-to-think-like-a-programmer-lessons-in-problem-solving-d1d8bf1de7d2/
 3. https://www.youtube.com/watch?v=azcrPFhaY9k
 4. https://builtin.com/data-science/pseudocode
+
+## 31/12/2026
+1. https://www.theodinproject.com/lessons/foundations-understanding-errors
+2. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ReferenceError
+3. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SyntaxError
+4. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypeError
+5. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_went_wrong
