@@ -185,3 +185,4 @@ and videos as well as some github sources.
 3. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SyntaxError
 4. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypeError
 5. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_went_wrong
+6. https://www.theodinproject.com/lessons/foundations-rock-paper-scissors#step-4-declare-the-players-score-variables
