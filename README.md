@@ -230,3 +230,6 @@ ___
 2. https://onextrapixel.com/10-principles-for-keeping-your-programming-code-clean/
 3. https://blog.codinghorror.com/code-tells-you-how-comments-tell-you-why/
 4. https://blog.codinghorror.com/coding-without-comments/
+5. https://www.theodinproject.com/lessons/foundations-loops-and-arrays
+6. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Loops
+7. https://javascript.info/while-for
