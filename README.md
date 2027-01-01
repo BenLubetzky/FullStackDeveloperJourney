@@ -186,3 +186,9 @@ and videos as well as some github sources.
 4. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypeError
 5. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_went_wrong
 6. https://www.theodinproject.com/lessons/foundations-rock-paper-scissors#step-4-declare-the-players-score-variables
+
+## 01/01/2027
+1. https://www.theodinproject.com/lessons/foundations-clean-code
+2. https://onextrapixel.com/10-principles-for-keeping-your-programming-code-clean/
+3. https://blog.codinghorror.com/code-tells-you-how-comments-tell-you-why/
+4. https://blog.codinghorror.com/coding-without-comments/
